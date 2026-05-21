@@ -425,7 +425,7 @@ github.com/sigstore/rekor/pkg/generated/models
 # github.com/sigstore/sigstore v1.4.4
 ## explicit; go 1.18
 github.com/sigstore/sigstore/pkg/cryptoutils
-# github.com/sirupsen/logrus v1.9.0
+# github.com/sirupsen/logrus v1.9.1
 ## explicit; go 1.13
 github.com/sirupsen/logrus
 # github.com/spf13/afero v1.9.2
